@@ -4,10 +4,16 @@ Estudante de **Análise e Desenvolvimento de Sistemas** no Centro Universitário
 
 ## 🚀 No que estou focado agora
 
-- ☕ **Java** e **orientação a objetos**, com a Maratona Java da DevDojo
-- 🧠 **Lógica de programação**, com exercícios próprios
+- ☕ **Java**: Maratona Java da DevDojo, já na aula 100
+- 🧩 **Orientação a objetos**: encapsulamento, associação, herança, classes abstratas, interfaces e polimorfismo
+- ⚠️ **Tratamento de exceções**: try/catch/finally, checked e unchecked
 - 🎨 **HTML e CSS**, com páginas que fiz nos cursos
 - 🌱 **Git e GitHub** para versionar e publicar meus estudos
+
+## 📚 Próximos passos
+
+- 🗄️ **SQL** e banco de dados
+- 🍃 **Spring Boot**
 
 ## 🧰 Ferramentas
 
@@ -29,6 +35,7 @@ Estudante de **Análise e Desenvolvimento de Sistemas** no Centro Universitário
 ## 📫 Vamos conversar?
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/victor-eduardo-533954347)
-- 🌐 Portfólio: [[Acesse Meu Portifolio](https://victor7z.github.io/meu-portifolio1/)]
+- 🌐 [Meu portfólio](https://victor7z.github.io/meu-portifolio1/)
+- 📍 São Paulo - SP | Disponível para estágio em qualquer horário (faculdade EAD)
 
 Se você tem uma vaga de estágio em Java ou quer trocar uma ideia sobre programação, é só chamar! 🚀
